@@ -1,11 +1,8 @@
 package com.user.services;
 
-import com.user.entities.User;
-import org.springframework.context.annotation.Bean;
-import org.springframework.stereotype.Component;
-import org.springframework.stereotype.Service;
-
 import java.util.List;
+
+import com.user.entities.User;
 
 
 public interface UserService
